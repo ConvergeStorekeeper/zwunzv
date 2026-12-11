@@ -1,0 +1,16 @@
+{
+  "algorithm": "sha256",
+  "version": 1,
+  "generatedAt": 1790578802358,
+  "gitCommit": "1db108804c8bb721871ab989705d2f0d0827458c",
+  "counts": {
+    "universe": 1,
+    "daily": 300,
+    "minuteFiles": 357
+  },
+  "hashes": {
+    "universe": "84de33887b99836145d2c2e9d83007f1bf22d3252828f9e6d1756097b3c2612f",
+    "daily": "7c3c204d080f4161afea6018688bf51170db7176ea475ddb42c11f009db31cb9",
+    "minutes": "a967913f980c25627c582e2051029b91c14ef1c0a677c835893fa86fa77a4fc6"
+  }
+}
